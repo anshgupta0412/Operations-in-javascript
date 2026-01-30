@@ -1,0 +1,22 @@
+Various Operations in JavaScript !!!...
+let a = 10;
+undefined
+let b = 20;
+undefined
+
+1) a - b;
+   -10
+2) b - a
+   10
+3) a % b
+   10
+4) b % a
+   0
+5) a * b;
+   200
+6) a / b
+   0.5
+7) b / a 
+   2
+8) a + b
+   30
